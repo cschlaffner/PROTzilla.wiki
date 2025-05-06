@@ -5,9 +5,9 @@
 ### Sections
 ### Step
 # Working on a Run
-# Start page
+### Start page
 (Managing workflows and runs, favorites, tags)
-# Run page
+### Run page
 (Current step with parameter & result as plot & table, sidebar to navigate between steps, calculation states)
 # Settings
 ### Customizing Plot Appearance
