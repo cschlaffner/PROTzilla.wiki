@@ -1,9 +1,17 @@
 (Some kind of introduction)
 # Key Concepts in PROTzilla
-### Workflow
-### Run
-### Sections
 ### Step
+A step is a singular method or operation that transforms input data (mostly the data table from the previous step) into an output data table, often with plots and graphs that further describe what the transformation of the data did. 
+### Sections
+Each step belongs to a section. In PROTzilla, there currently exist 4 different section, categorising all steps by similarity. 
+The "Importing" section has all steps concerning the import of all kinds of protein and peptide data, aswell as additional metadata.
+The "Data Preprocessing" section contains steps that are useful to prepare the data, for example using imputation, normalisation or filtering, before the actual analysis starts.
+The "Data Analysis" section provides steps that perform different analyses method.
+The "Data Integration" section contains steps that allow additional external data to be used for further analysis.
+### Workflow
+A workflow is a sequence of steps with set parameters (that can differ from the default values) per step.
+### Run
+A run is an executed workflow with input data and all produced output files. It also contain its own metadata. The run may only be partially executed, meaning not all steps from the underlying workflow were calculated. 
 # Working on a Run
 ### Start page
 (Managing workflows and runs, favorites, tags)
