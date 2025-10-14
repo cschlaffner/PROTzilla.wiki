@@ -9,12 +9,13 @@ The "Data Preprocessing" section contains steps that are useful to prepare the d
 The "Data Analysis" section provides steps that perform different analyses method.
 The "Data Integration" section contains steps that allow additional external data to be used for further analysis.
 ### Workflow
-A workflow is a sequence of steps with set parameters (that can differ from the default values) per step.
+A workflow is a sequence of steps with set parameters (that can differ from the default values) per step. It does not contain any protein-adjacent data.
 ### Run
 A run is an executed workflow with input data and all produced output files. It also contain its own metadata. The run may only be partially executed, meaning not all steps from the underlying workflow were calculated. 
 # Working on a Run
 ### Start page
 (Managing workflows and runs, favorites, tags)
+Runs and workflows can be imported and exported, making the sharing of research easy. Runs are exported as .zip-files and must be imported as such, while exported and the to be imported workflows are .yaml files.
 ### Run page
 (Current step with parameter & result as plot & table, sidebar to navigate between steps, calculation states)
 # Settings
