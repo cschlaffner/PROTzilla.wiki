@@ -12,6 +12,7 @@
 | P60709      | ACTB       | 8.41E7                        | 8.20E7                        | 8.35E7                         |
 | Q9Y6K9      | UCHL1      | 1.02E6                        | _NaN_                         | 9.60E5                         |
 | P68431      | H3F3A      | _NaN_                         | _NaN_                         | 1.02E6                         |
+
 **Intensity**
 	Summe aller Intensitäten aller Peptide eines Proteins
 
