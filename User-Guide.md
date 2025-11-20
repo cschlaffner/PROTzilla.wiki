@@ -22,6 +22,44 @@ Runs and workflows can be imported and exported, making the sharing of research 
 # Settings
 ### Customizing Plot Appearance
 ### Manage Databases
+
+### PTM Visualization Settings
+
+The settings of the PTM visualizations are controlled via a YAML file. 
+An example can be downloaded from the settings page, modified as needed, and then uploaded again.
+The settings are made up of three parts:
+
+- modifications that should be displayed
+- general color settings
+- other settings
+
+**Modifications**
+
+This section consists of a list of modifications, each with associated key-value pairs.
+The plots will only show modifications specified in this section, even if additional modifications were identified in the experiment.
+(However, a warning will be displayed if more PTMs are found that were not configured.)
+
+Each key of the list should be the name of the modification as found in the evidence.txt.
+This then maps to: 
+- `name`: a display name used in the plot
+- `sites`: the amino acid shorthands where this modification can be found, e.g., `K` or `R`
+- `color`: a hexadecimal color code to control how modifications are displayed in plots
+- `above_below`: controls if a modification is plotted above or below the protein sequence
+
+**General Color Settings**
+
+- The color of cleavages can be controlled via `cleavage_label_color`. 
+  Additionally, `cleavage_scale_color_high`, `cleavage_scale_color_low`, and `cleavage_scale_color_mid` can be used to control color scales used for the cleavages in the Details plot, setting the extrema and midpoint of the color scale.
+- Similarly, the color scales for PTMs in the Details plot are controlled by `ptm_scale_color_high`, `ptm_scale_color_low`, and `ptm_scale_color_mid`.
+- Different sequence regions (belonging to different isoforms) can be colored by assigning `A` and `B` in `sequence_region_colors` appropriate hex colors. In this case, `A` and `B` have to match the group defined in the metadata file for the regions.
+- If you want to use your own colors for groups in the details plot, use `group_label_colors` and add a key-value pair for each group name.
+
+**Other Settings**
+
+- The protein sequence can be displayed vertically instead of horizontally by setting `vertical_orientation` to `false`.
+- As implied, `label angles` controls the rotation of labels using an integer number that represents the degree of the angle.
+
+
 ### Further information
 # PROTzilla as a command line tool
 A command line based runner for PROTzilla workflows is available via `runner_cli.py`. 
