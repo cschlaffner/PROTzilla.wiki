@@ -103,7 +103,7 @@ python runner_cli.py <workflow-name> <file-input-map-path> [options]
 
 ## Example 
 ```bash
-PYTHONPATH=backend:. python runner_cli.py my_modified_standard_workflow /path/to/my_modified_standard_workflow.file_input_map.yaml --run-name MyRunForTheRunner
+python runner_cli.py my_modified_standard_workflow /path/to/my_modified_standard_workflow.file_input_map.yaml --run-name MyRunForTheRunner
 ```
 This command runs the workflow `my_modified_standard_workflow` using the file inputs defined in `/path/to/my_modified_standard_workflow.file_input_map.yaml`.
 
