@@ -68,7 +68,7 @@ This then maps to:
 
 # PROTzilla as a command line tool
 A command line based runner for PROTzilla workflows is available via `runner_cli.py`. 
-It allows you to run PROTzilla workflows from the command line, which can be useful for batch processing or automation tasks. 
+It allows you to run saved PROTzilla workflows from the command line, which can be useful for batch processing or automation tasks. 
 The runner calculates a given dataset on a given workflow without the need for a graphical user interface.
 It is recommended to adjust one of the template workflows `standard`, `only_import` and `only_import_and_filter_proteins` for your calculation needs via the regular PROTzilla user interface and then save it as a new workflow with the save icon right of the run's name.
 
@@ -76,19 +76,47 @@ Please be aware of the fact that the template workflows do not have all necessar
 
 The command line interface can be started with the following command:
 
+When a workflow is saved in the frontend, PROTzilla also creates a corresponding file input mapping file:
+- `backend/user_data/workflows/<workflow_name>.file_input_map.yaml`
+
+You can use this file as a starting point and replace the `null` values with the paths to your actual input files.
+
+## Starting the command line interface
+
 ```bash
 python runner_cli.py -h
 ```
 This will display the help message with all available options and arguments.
-An example execution could be like this:
 
+## Basic usage 
+The general form is:
 ```bash
-python runner_cli.py --meta-data-path /path/to/meta_data.csv -n MyRunForTheRunner -d disk -v my_modified_standard_workflow /path/to/proteinGroups.txt
+python runner_cli.py <workflow-name> <file-input-map-path> [options]
 ```
 
-This command will run the workflow `my_modified_standard_workflow` on the input file `/path/to/proteinGroups.txt` with the metadata provided in `/path/to/meta_data.csv`. The workflow `my_modified_standard_workflow` will be used, and the run will be saved to disk. The run will be named `MyRunForTheRunner`. During execution more console information is shown due to the `-v` flag.
+- workflow-name: Name of a workflow, saved in /user_data/workflows.
+- file-input-map-path: Path to a YAML file using step_id -> {field_name: path}.
+- [options]: 
+  - --run-name <run-name> to set a custom name for the created run
+  - --all-plots to save all generated plots as HTML files
+  - --verbose to log the parsed CLI arguments
 
-#### Troubleshooting
+## Example 
+```bash
+PYTHONPATH=backend:. python runner_cli.py my_modified_standard_workflow /path/to/my_modified_standard_workflow.file_input_map.yaml --run-name MyRunForTheRunner
+```
+This command runs the workflow `my_modified_standard_workflow` using the file inputs defined in `/path/to/my_modified_standard_workflow.file_input_map.yaml`.
+
+A minimal file input mapping could look like this:
+
+```yaml
+s00001_MaxQuantImport:
+  file_path: /path/to/proteinGroups.txt
+s00014_MetadataImport:
+  file_path: /path/to/meta_data.csv
+```
+
+## Troubleshooting
 Please make sure to not have any spaces in the path to the input files or the workflow name or look up the correct escaping method
 for your operating system. These will be handled as separate arguments and will lead to an error.
 
