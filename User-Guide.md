@@ -94,7 +94,7 @@ The general form is:
 python runner_cli.py <workflow-name> <file-input-map-path> [options]
 ```
 
-- workflow-name: Name of a workflow, saved in /user_data/workflows.
+- workflow-name: Name of a workflow, saved in backend/user_data/workflows.
 - file-input-map-path: Path to a YAML file using step_id -> {field_name: path}.
 - [options]: 
   - --run-name <run-name> to set a custom name for the created run
