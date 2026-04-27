@@ -74,8 +74,6 @@ It is recommended to adjust one of the template workflows `standard`, `only_impo
 
 Please be aware of the fact that the template workflows do not have all necessary fields specified and will fail if you try to run them without adjusting them first.
 
-The command line interface can be started with the following command:
-
 When a workflow is saved in the frontend, PROTzilla also creates a corresponding file input mapping file:
 - `backend/user_data/workflows/<workflow_name>.file_input_map.yaml`
 
