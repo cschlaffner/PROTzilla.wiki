@@ -79,14 +79,40 @@ When a workflow is saved in the frontend, PROTzilla also creates a corresponding
 
 You can use this file as a starting point and replace the `null` values with the paths to your actual input files.
 
-## Starting the command line interface
+## Installing the local runner environment
+
+The runner requires a local Python installation with the PROTzilla dependencies installed.
+We recommend using Conda with Python 3.11.
+
+**1. First, clone or download the PROTzilla repository and open a terminal in the PROTzilla directory:**
+```bash
+git clone https://github.com/cschlaffner/PROTzilla.git
+cd PROTzilla
+```
+**2. Create and install the runner-environment:**
 
 ```bash
+conda create -n protzilla-runner python=3.11
+conda activate protzilla-runner
+pip install -r requirements.txt
+python install_scripts/database_download.py
+conda deactivate
+```
+
+## Starting the command line interface
+
+Before running the command line runner, make sure that the Conda environment is activated and that you are in the PROTzilla directory:
+
+```bash
+conda activate protzilla-runner
+cd PROTzilla
+```
+Then start the command line interface with:
+```
 python runner_cli.py -h
 ```
 This will display the help message with all available options and arguments.
 
-## Basic usage 
 The general form is:
 ```bash
 python runner_cli.py <workflow-name> <file-input-map-path> [options]
