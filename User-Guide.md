@@ -105,7 +105,6 @@ Before running the command line runner, make sure that the Conda environment is 
 
 ```bash
 conda activate protzilla-runner
-cd PROTzilla
 ```
 Then start the command line interface with:
 ```
