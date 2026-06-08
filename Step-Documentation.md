@@ -53,8 +53,10 @@ Data preprocessing steps prepare imported data for downstream analysis by filter
 ### Filter Peptides: PEP Threshold
 Removes all peptides whose PEP value is greater than the selected threshold.
 
-The PEP threshold indicates the probability that an identified peptide was assigned incorrectly. It is defined as:
+The PEP threshold indicates the probability that an identified peptide was assigned incorrectly. 
+It is defined as:
 $$\text{PEP} = P(\text{false positive identification} \mid \text{given hit})$$
+
 The smaller the PEP value, the more reliable the peptide identification.
 
 ### Filter Peptides: Existing Proteins
