@@ -54,6 +54,7 @@ Data preprocessing steps prepare imported data for downstream analysis by filter
 Removes all peptides whose protein ID is not found in the given protein dataframe.
 
 ### Filter Peptides: Existing Samples
+Removes all peptides whose sample is not found in the given protein dataframe.
 
 ### Filter Peptides: PEP Threshold
 Removes all peptides whose PEP value is greater than the selected threshold.
