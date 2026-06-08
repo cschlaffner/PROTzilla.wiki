@@ -51,6 +51,7 @@ Data preprocessing steps prepare imported data for downstream analysis by filter
 ## Filter Peptides
 
 ### Filter Peptides: Existing Proteins
+Removes all peptides whose protein ID is not found in the given protein dataframe.
 
 ### Filter Peptides: Existing Samples
 
