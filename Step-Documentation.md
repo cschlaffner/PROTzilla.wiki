@@ -7,6 +7,12 @@ Each step is assigned to one of the following four categories:
 4. Data Integration: Combines, maps, annotates, or links data from multiple sources to enrich or contextualize the analysis.
 
 
+TODO: Write more about steps. something like: 
+- What Is a Step?
+- Typical Workflow Structure
+- etc..
+
+
 
 
 
