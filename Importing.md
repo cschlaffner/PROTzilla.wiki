@@ -10,6 +10,8 @@ Importing steps are the first stage in the workflow of every run in PROTZilla. I
 
 ### Fasta Protein Sequence Import
 
+Imports protein sequences from a FASTA file (`*.fasta`, `*.fa`, or `*.faa`). PROTZilla extracts the protein identifier and amino acid sequence for each entry.
+
 ## Metadata Import
 
 ### Metadata Import
