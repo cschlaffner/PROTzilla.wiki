@@ -21,6 +21,6 @@ PROTzilla helps users to:
 
 This wiki is organized into three main sections:
 
-* [User Guide](User-Guide) — for learning how to use PROTzilla in practice.
-* [Step Documentation](Step-Documentation) — for understanding the available workflow steps.
-* [Developer Guide](Developer-Guide) — for contributors and developers who want to understand or extend the codebase.
+* [User Guide](User-Guide): for learning how to use PROTzilla in practice.
+* [Step Documentation](Step-Documentation): for understanding the available workflow steps.
+* [Developer Guide](Developer-Guide): for contributors and developers who want to understand or extend the codebase.
